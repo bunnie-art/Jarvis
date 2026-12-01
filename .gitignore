@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Secrets & credentials — NEVER commit these
+.env
+credentials.json
+token.json
+*.pem
+
+# Knowledge-base vector store (local, rebuildable)
+db/
+
+# Generated audio
+output.wav
+*.wav
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
